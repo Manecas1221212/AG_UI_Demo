@@ -27,3 +27,4 @@ AG-UI is an event-based protocol that enables dynamic communication between agen
 ## Behind the scenes
 
 What is happening in this repo (cloned from the langraph demo but tailored to Anthropic models) is that the agent now has got a state that can be changed directly from the UI, and the UI itself also reacts to any changes in agent state.
+In theory the Agent would be able to write react code and create new components on the fly, in practice this is not happening...try the demo out and ask for it to create a line chart, it will say it cant because there is no line-chart tool, i.e., it is normal tool calling.
